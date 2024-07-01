@@ -1,4 +1,4 @@
-# Known available options for XML elements
+# Currently known PreSonus StudioOne _options_ for various _surface.XML_ control types
 The below is a table of available options for various XML elements. For example,
 ```XML
 <Control name="padLEDColor[1]" type="rgb" options="transmit fastupdate">
