@@ -12,7 +12,7 @@ The below is a table of available options for various XML elements. For example,
 
 Options:
 
-**Name**|**XML element name**|**Description**
+**Name**|**XML_element_name**    |**Description**
 :-----|:-----|:-----
 toggle|Radio, Toggle,|This turns a control ON or OFF
 latching|Radio, Toggle|toggles a control ON or OFF when pressed
@@ -25,13 +25,13 @@ public|Control|Makes this control visible in Studio One
 fastupdate|Control|Do this fast
 pageable|Control|Allows a control to be pageable into multiple banks etc
  | | 
-above|Value, Relative|unknown 
+above|Value, Relative|_Unknown what this does_
  | | 
 signed|MidiMessage|The midi value is signed / sign magnitude
 plain|MidiMessage|The midi value is an unsigned integer
 reversed|MidiMessage|The midi value is reversed
 complement|MidiMessage|The midi value is two’s complement
-msblsb|MidiMessage| 
+msblsb|MidiMessage|_Unknown what this does_
 through|MidiMessage|Send the message through
  | | 
 autorepeat|Command|Allows you to hold a button and make a command repeat, like sending an "up" navigation command over and over while held
