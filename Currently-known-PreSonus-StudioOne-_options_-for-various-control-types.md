@@ -31,7 +31,7 @@ signed|MidiMessage|The midi value is signed / sign magnitude
 plain|MidiMessage|The midi value is an unsigned integer
 reversed|MidiMessage|The midi value is reversed
 complement|MidiMessage|The midi value is two’s complement
-msblsb|MidiMessage|Stands for MSB/LSB which uses 2x 7bit MIDI values for controls
+msblsb|MidiMessage|Stands for MSB/LSB which lets you use 2x 7bit MIDI values for controls
 through|MidiMessage|Send the message through
  | | 
 autorepeat|Command|Allows you to hold a button and make a command repeat, like sending an "up" navigation command over and over while held
