@@ -12,6 +12,9 @@ It has to be mapped like so:
 or
 `<MidiMessage status="NoteOn" channel="15" address="#07"/>`
 
-90 to 9F are NoteOn messages (see the quick reference card . The second digit (0..F) is the MIDI channel, so you probably won't need the channel attribute if you use these values instead of "NoteOn".
+90 to 9F are NoteOn messages (see the quick reference card below). The second digit (0..F) is the MIDI channel, so you probably won't need the channel attribute if you use these values instead of "NoteOn".
 
 Data1 is the address attribute and Data2 is the actual value of the message. In case of a NoteOn message it's the velocity.
+
+
+![Presonus-Studio-One-suface-XML-cheatsheet](https://github.com/SillyKeith/StudioOne-LaunchKey-Mini-MK3/assets/28606059/14555b1e-987f-42d5-a7d8-7986bc32e25f)
